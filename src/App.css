@@ -1,0 +1,13 @@
+.container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.search-box input, button {
+  padding: 10px;
+  margin: 5px;
+}
+
+.weather-box {
+  margin-top: 20px;
+}
